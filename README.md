@@ -1,54 +1,19 @@
-<h3 align="left">Hello, I'm Mourão! 👋</h3>
+# Felipe Mourão
 
-###
+**Desenvolvedor Full Stack · foco em backend**
 
-<p align="left">- 🧑🏼‍💻 Software Engineer</p>
+## Habilidades
 
-###
+- Desenvolvimento de APIs REST e aplicações em tempo real com WebSockets.
+- Integração de pagamentos e serviços externos.
+- Modelagem de dados, otimização de consultas e testes automatizados.
+- Conteinerização e automação de deploy com CI/CD.
 
-<h2 align="left">Techs</h2>
+## Stack
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original-wordmark.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" height="40" alt="nuxtjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-</div>
-
-###
-
-<!-- <h2 align="left">Stats</h2>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sr-Mourao&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vue-dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Sr-Mourao&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=vue-dark&hide_border=false&order=2" height="150" alt="languages graph"  />
-<!--   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sr-Mourao&radius=16&theme=gotham&area=true&order=5" height="300" alt="activity-graph graph"  /> -->
-</div>
-
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/felipe-mour%C3%A3o-43abba221" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/srmourao/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-</div> -->
+- **Linguagens:** TypeScript, JavaScript, SQL e PHP
+- **Backend:** Node.js, NestJS, Express, Laravel e Socket.IO
+- **Frontend:** Vue.js, Nuxt, Vuetify, React e Tailwind CSS
+- **Banco de dados e cache:** PostgreSQL, TimescaleDB, MySQL, SQLite, MongoDB e Redis
+- **Infraestrutura:** AWS, Docker, Linux e GitHub Actions
+- **Testes e documentação:** Jest, Vitest, Cypress, Postman e Swagger / OpenAPI
