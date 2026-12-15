@@ -1,54 +1,24 @@
-<h3 align="left">Hello, I'm Mourão! 👋</h3>
+# Felipe Mourão
 
-###
+**Desenvolvedor Full Stack com foco em backend** · Curitiba, Brasil
 
-<p align="left">- 🧑🏼‍💻 Software Engineer</p>
+Desenvolvo APIs e aplicações web com Node.js, TypeScript e NestJS. Trabalho com monitoramento em tempo real, integrações de pagamento e aplicações na AWS. Em produção, investigo incidentes e gargalos em consultas PostgreSQL e TimescaleDB.
 
-###
+[Portfólio](https://mouraocode.com.br/) · [LinkedIn](https://www.linkedin.com/in/srmourao/)
 
-<h2 align="left">Techs</h2>
+## Projetos em destaque
 
-###
+- **[Raízes do Nordeste](https://github.com/Sr-Mourao/raizes-do-nordeste-api#testes)** · API REST de pedidos e estoque com Node.js e SQLite. Os testes cobrem dois pedidos disputando a última unidade, a reversão de uma reserva parcial e a repetição de um pagamento simulado sem registrá-lo duas vezes.
+- **[Bike Polo Brasil](https://bikepolo.com.br/)** · Projeto próprio para organizar jogadores e equipes. Implementei login com Google, envio de e-mails e o ambiente de produção.
+- **[2º Pior Campeonato de Bike Polo](https://github.com/Sr-Mourao/sistema-campeonato-bikepolo)** · Colaborei num fork usado em um campeonato real, com correções na súmula e no placar da transmissão. Também trabalhei na [automação do deploy com GitHub Actions](https://github.com/Sr-Mourao/sistema-campeonato-bikepolo/pull/27). [Resultados do evento](https://pior.bikepolo.com.br/torneio/resultados).
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original-wordmark.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" height="40" alt="nuxtjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-</div>
+## Tecnologias
 
-###
+- **Backend:** Node.js, TypeScript, NestJS, APIs REST e Socket.IO
+- **Dados:** PostgreSQL, TimescaleDB, SQLite e MongoDB
+- **Frontend:** Vue.js, Nuxt e React
+- **Infraestrutura:** AWS, Docker e GitHub Actions
 
-<!-- <h2 align="left">Stats</h2>
+## In English
 
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sr-Mourao&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vue-dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Sr-Mourao&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=vue-dark&hide_border=false&order=2" height="150" alt="languages graph"  />
-<!--   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sr-Mourao&radius=16&theme=gotham&area=true&order=5" height="300" alt="activity-graph graph"  /> -->
-</div>
-
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/felipe-mour%C3%A3o-43abba221" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/srmourao/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-</div> -->
+I'm a full-stack developer focused on backend systems. I build REST APIs and real-time web applications with Node.js, TypeScript and NestJS, and work with payment integrations, SQL, and production systems on AWS.
